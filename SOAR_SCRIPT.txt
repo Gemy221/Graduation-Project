@@ -1,0 +1,246 @@
+import requests
+import urllib3
+import time
+from datetime import datetime, timedelta, timezone
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+# ================= SETTINGS =================
+
+ELASTIC_URL = "http://localhost:9200/.internal.alerts-security.alerts-*/_search"
+ELASTIC_AUTH = ("elastic", "123456")
+CHECK_INTERVAL = 60
+
+WEBHOOKS = {
+    "quarantine":     "http://localhost:3001/api/v1/hooks/webhook_355c3ff6-21d8-4802-90a2-df79e2080450",
+    "block_ip":       "http://localhost:3001/api/v1/hooks/webhook_b0025aed-8af1-46c0-ab9f-254de388a58f",
+    "disable_device": "http://localhost:3001/api/v1/hooks/webhook_92f709b5-2092-4b72-974c-55547c8e94f8",
+    "shutdown":       "http://localhost:3001/api/v1/hooks/webhook_63a969b4-d8b5-4f79-a1c9-2f597aae646a",
+    "email":          "http://localhost:3001/api/v1/hooks/webhook_927ee033-3571-4513-ba05-3727d71256e2",
+}
+
+ACTION_DESCRIPTIONS = {
+    "quarantine": "Device automatically quarantined",
+    "block_ip": "Source IP automatically blocked",
+    "disable_device": "Device automatically disabled",
+    "shutdown": "Emergency shutdown initiated",
+    "email": "Security notification generated"
+}
+
+RULE_ACTIONS = {
+
+    # QUARANTINE
+    "IoT Camera Device Takeover Detection": "quarantine",
+    "Smart Lock Forced Unlock Attack": "quarantine",
+
+    # BLOCK IP
+    "Camera Brute Force Attack Detection": "block_ip",
+    "Smart Lock Brute Force Attack": "block_ip",
+    "Smart Lock Replay Attack": "block_ip",
+
+    # DISABLE DEVICE
+    "Motion Sensor - Confirmed Flood Attack": "disable_device",
+    "IoT Motion Injection Attack Detection": "disable_device",
+    "Motion Sensor - Data Suppression Attack": "disable_device",
+    "Unauthorized Light Access or Configuration Change": "disable_device",
+    "Abnormal Brightness Spike Activity": "disable_device",
+
+    # SHUTDOWN
+    "Temperature Spike Detection": "shutdown",
+    "Freezing Attack Detection": "shutdown",
+
+    # EMAIL ONLY
+    "IoT Replay Attack Detection": "email",
+    "Suspicious Light Night Activity": "email",
+    "Excessive Light Toggle Activity": "email",
+    "Motion Sensor - Anomaly Detection": "email",
+    "Motion Sensor - Suspicious Activity": "email",
+    "IoT Multi-Device Attack Detection": "email"
+}
+
+sent_alerts = set()
+
+
+def decide_action(alert):
+    return RULE_ACTIONS.get(alert.get("rule_name", ""), "email")
+
+
+def build_query(minutes=5):
+    now = datetime.now(timezone.utc)
+    time_ago = now - timedelta(minutes=minutes)
+
+    return {
+        "size": 100,
+        "sort": [{"@timestamp": {"order": "desc"}}],
+        "query": {
+            "bool": {
+                "must": [
+                    {"match": {"event.kind": "signal"}}
+                ],
+                "filter": [
+                    {
+                        "range": {
+                            "@timestamp": {
+                                "gte": time_ago.isoformat()
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+
+
+def fetch_alerts():
+    response = requests.post(
+        ELASTIC_URL,
+        json=build_query(),
+        auth=ELASTIC_AUTH,
+        verify=False,
+        timeout=15
+    )
+
+    print(f"[+] Elasticsearch Status: {response.status_code}")
+    response.raise_for_status()
+
+    return response.json()
+
+
+def send_to_webhook(action, payload):
+    url = WEBHOOKS.get(action)
+
+    if not url:
+        print(f"[!] No webhook configured for {action}")
+        return
+
+    try:
+        response = requests.post(
+            url,
+            json=payload,
+            timeout=15
+        )
+
+        print(
+            f"[+] Sent to '{action}' webhook → "
+            f"{response.status_code}"
+        )
+
+    except Exception as e:
+        print(f"[ERROR] Webhook '{action}' failed: {e}")
+
+
+def check_and_send():
+    global sent_alerts
+
+    data = fetch_alerts()
+
+    hits = data.get("hits", {}).get("hits", [])
+
+    print(f"[+] Found {len(hits)} alerts")
+
+    for hit in hits:
+
+        alert_id = hit.get("_id")
+
+        if not alert_id:
+            continue
+
+        if alert_id in sent_alerts:
+            continue
+
+        sent_alerts.add(alert_id)
+
+        raw = hit.get("_source", {})
+
+        alert = {
+            "rule_name": raw.get(
+                "kibana.alert.rule.name",
+                "Unknown Rule"
+            ),
+            "severity": raw.get(
+                "kibana.alert.severity",
+                "unknown"
+            ),
+            "risk_score": raw.get(
+                "kibana.alert.risk_score",
+                0
+            ),
+            "reason": raw.get(
+                "kibana.alert.reason",
+                "No reason"
+            ),
+            "source_ip": (
+                raw.get("source.ip")
+                or raw.get("source_ip")
+                or "N/A"
+            ),
+            "destination_ip": (
+                raw.get("destination.ip")
+                or raw.get("destination_ip")
+                or "N/A"
+            ),
+            "host_name": (
+                raw.get("host.name")
+                or raw.get("host_name")
+                or "N/A"
+            ),
+            "device_id": (
+                raw.get("device_id")
+                or raw.get("host.name")
+                or "unknown"
+            ),
+            "event_category": (
+                raw.get("event.category")
+                or raw.get("event_category")
+                or "N/A"
+            ),
+            "event_action": (
+                raw.get("event.action")
+                or raw.get("event_action")
+                or "N/A"
+            ),
+            "@timestamp": raw.get(
+                "@timestamp",
+                "N/A"
+            ),
+            "alert_status": raw.get(
+                "kibana.alert.workflow_status",
+                "open"
+            ),
+            "es_id": str(alert_id)
+        }
+
+        action = decide_action(alert)
+
+        alert["action"] = action
+        alert["action_description"] = ACTION_DESCRIPTIONS[action]
+
+        print("\n===================================")
+        print(f"[+] Alert ID  : {alert_id}")
+        print(f"[+] Rule      : {alert['rule_name']}")
+        print(f"[+] Severity  : {alert['severity']}")
+        print(f"[+] Device ID : {alert['device_id']}")
+        print(f"[+] Source IP : {alert['source_ip']}")
+        print(f"[+] Action    : {action}")
+        print("===================================\n")
+
+        if action != "email":
+            send_to_webhook(action, alert)
+
+        send_to_webhook("email", alert)
+
+
+if __name__ == "__main__":
+
+    print("\n===================================")
+    print("  SIEM Alert Forwarder v3 Started")
+    print("  Elasticsearch → Shuffle")
+    print("===================================\n")
+
+    while True:
+        try:
+            check_and_send()
+        except Exception as e:
+            print(f"[ERROR] {e}")
+
+        time.sleep(CHECK_INTERVAL)

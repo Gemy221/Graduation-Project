@@ -1,0 +1,2380 @@
+[
+    {
+        "id": "9aa542a3646b96fc",
+        "type": "tab",
+        "label": "Camera",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c3bf446aae92cd9b",
+        "type": "tab",
+        "label": "Light",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "d638868887369a2c",
+        "type": "tab",
+        "label": "Motion Sensors",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "8ba0a3ceceea8637",
+        "type": "tab",
+        "label": "SmartLock",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "1299a00587559526",
+        "type": "tab",
+        "label": "Temperature Sensor",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "43d64bf7423f98cf",
+        "type": "tab",
+        "label": "Master IoT Flow",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fdf181ef1f696776",
+        "type": "tab",
+        "label": "Camera-Attacks",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3697c91fd2ebda22",
+        "type": "tab",
+        "label": "Light Attack",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "be59a8332608e6fc",
+        "type": "tab",
+        "label": "Motion Attack",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b00939799c682670",
+        "type": "tab",
+        "label": "Temperature Attack",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "2aab319bfc9fa92f",
+        "type": "tab",
+        "label": "SmartLock Attack",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e9bfcee86f13cfce",
+        "type": "tab",
+        "label": "SOAR Actions",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "422a79c4c282f1c0",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "5",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "652bc17a41543368",
+        "type": "mqtt-broker",
+        "name": "Test",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker_cam",
+        "type": "mqtt-broker",
+        "name": "My MQTT Broker",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {}
+    },
+    {
+        "id": "c667d11ecf8cfd13",
+        "type": "mqtt-broker",
+        "name": "localhost",
+        "broker": "",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "26ae90dd4a113ef8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c2817e4a04934171",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "eded604fb909b46f",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "27d844ea91bdb058",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c7d14c9e9a34e88b",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mosquitto",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d879b57e9c88522e",
+        "type": "mqtt-broker",
+        "z": "d638868887369a2c",
+        "name": "Local MQTT",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "mosquitto",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closePayload": "",
+        "willTopic": "",
+        "willPayload": ""
+    },
+    {
+        "id": "06cad6acd93021ab",
+        "type": "function",
+        "z": "9aa542a3646b96fc",
+        "name": "Format Camera Event",
+        "func": "const now = new Date().toISOString();\n\nconst device_id = msg.device_id || \"cam-001\";\nconst severity = (msg.severity || \"info\").toLowerCase();\n\nconst severityMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nif (!severityMap[severity]) {\n    node.error(\"Invalid severity\");\n    return null;\n}\n\nconst severity_level = severityMap[severity];\n\n/* room first */\nconst room = msg.meta?.room || \"corridor\";\n\n/* dynamic camera name based on room */\nconst cameraNames = {\n    corridor: \"Corridor Camera\",\n    reception: \"Reception Camera\",\n    main_office: \"Main Office Camera\",\n    meeting_room: \"Meeting Room Camera\",\n    server_room: \"Server Room Camera\"\n};\n\nconst device_name = cameraNames[room] || \"Security Camera\";\n\nmsg.payload = {\n    \"@timestamp\": now,\n\n    device_id: device_id,\n    device_name: device_name,\n    device_type: \"camera\",\n\n    site: msg.meta?.site || \"small-office\",\n    room: room,\n\n    event_type: msg.event_type || \"unknown\",\n    category: msg.category || \"security\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: \"event_count\",\n    metric_value: 1,\n    metric_unit: \"event\",\n    threshold: 1,\n\n    source_ip:\n        msg.bodyPayload?.client_ip ||\n        msg.bodyPayload?.ip ||\n        \"192.168.1.20\",\n\n    status:\n        severity_level >= 3\n            ? \"anomalous\"\n            : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n            ? \"INC-\" + Date.now()\n            : null,\n\n    metadata: {\n        ...(msg.bodyPayload || {}),\n        camera_model: msg.meta?.camera_model || \"SimCam-X\",\n        stream_id: msg.meta?.stream_id || \"main\"\n    },\n\n    message: (msg.event_type || \"event\") + \" detected\"\n};\n\nmsg.topic =\n    `iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 360,
+        "wires": [
+            [
+                "44d67e81f56553fe",
+                "ffe78c858bccb55e",
+                "9a591de99ca09bce"
+            ]
+        ]
+    },
+    {
+        "id": "3537aa6bd782b1a0",
+        "type": "inject",
+        "z": "9aa542a3646b96fc",
+        "name": "Heartbeat trigger",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 300,
+        "wires": [
+            [
+                "47928c745219ef6e"
+            ]
+        ]
+    },
+    {
+        "id": "47928c745219ef6e",
+        "type": "function",
+        "z": "9aa542a3646b96fc",
+        "name": "Build Heartbeat",
+        "func": "let uptime = flow.get(\"uptime_sec\") || 0;\nuptime += 20; // heartbeat interval in seconds\nflow.set(\"uptime_sec\", uptime);\n\nmsg.device_id = \"cam-001\";\nmsg.event_type = \"heartbeat\";\nmsg.severity = \"info\";\nmsg.category = \"system\";\n\nmsg.bodyPayload = {\n    status: \"online\",\n    uptime_sec: uptime,\n    cpu_usage_pct: 10 + Math.random() * 20,\n    memory_usage_pct: 30 + Math.random() * 20,\n    temperature_c: 35 + Math.random() * 8,\n    ip: \"192.168.1.20\",\n    firmware: \"1.0.3\"\n};\n\nmsg.meta = {\n    site: \"small-office\",\n    room: \"server_room\",\n    camera_model: \"SimCam-X\",\n    stream_id: \"main\"\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 300,
+        "wires": [
+            [
+                "06cad6acd93021ab"
+            ]
+        ]
+    },
+    {
+        "id": "44d67e81f56553fe",
+        "type": "mqtt out",
+        "z": "9aa542a3646b96fc",
+        "name": "iot/small-office/camera/cam-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1470,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "ffe78c858bccb55e",
+        "type": "debug",
+        "z": "9aa542a3646b96fc",
+        "name": "Camera Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1240,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "47c033d67539aa7d",
+        "type": "switch",
+        "z": "9aa542a3646b96fc",
+        "name": "Filter Login_Failure",
+        "property": "event_type",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "login_failure",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 370,
+        "y": 360,
+        "wires": [
+            [
+                "7e52125c7a78cca4"
+            ]
+        ]
+    },
+    {
+        "id": "7e52125c7a78cca4",
+        "type": "function",
+        "z": "9aa542a3646b96fc",
+        "name": "Detect Brute Force",
+        "func": "// Simple brute-force detection on raw login_failure events\n// Expects:\n// msg.device_id\n// msg.bodyPayload.username\n// msg.bodyPayload.client_ip\n// msg.meta (optional)\n\nlet failures = flow.get(\"login_failures\") || [];\nlet lastAlertTs = flow.get(\"login_bf_lastAlert\") || 0;\nlet now = Date.now();\nlet windowMs = 60 * 1000;       // 60-second sliding window\nlet threshold = 5;              // number of failures to trigger\nlet cooldownMs = 30 * 1000;     // minimum time between alerts (30s)\n\n// 1) Drop old failures (outside window)\nfailures = failures.filter(f => now - f.t <= windowMs);\n\n// 2) Count before adding this one\nlet countBefore = failures.length;\n\n// 3) Add this new failure\nfailures.push({\n    t: now,\n    client_ip: msg.bodyPayload.client_ip,\n    username: msg.bodyPayload.username\n});\nflow.set(\"login_failures\", failures);\n\n// 4) Count after adding\nlet countAfter = failures.length;\n\n// 5) Check if we JUST crossed the threshold and cooldown is over\nif (countBefore < threshold &&\n    countAfter >= threshold &&\n    (now - lastAlertTs) > cooldownMs) {\n\n    let ips = [...new Set(failures.map(f => f.client_ip))];\n    let users = [...new Set(failures.map(f => f.username))];\n\n    msg.event_type = \"login_bruteforce_suspected\";\n    msg.severity = \"critical\";\n    msg.category = \"security\";\n\n    msg.bodyPayload = {\n        total_failures: countAfter,\n        window_sec: windowMs / 1000,\n        suspected_usernames: users,\n        source_ips: ips,\n        lockout_enabled: true,\n        lockout_until: new Date(now + 15 * 60 * 1000).toISOString()\n    };\n\n    msg.device_id = msg.device_id || \"cam-001\";\n    msg.meta = msg.meta || { site: \"small-office\", room: \"server_room\" };\n\n    // remember when we last alerted\n    flow.set(\"login_bf_lastAlert\", now);\n\n    return msg;   // goes to Format Camera Event → MQTT\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 360,
+        "wires": [
+            [
+                "06cad6acd93021ab"
+            ]
+        ]
+    },
+    {
+        "id": "9a591de99ca09bce",
+        "type": "switch",
+        "z": "9aa542a3646b96fc",
+        "name": "Filter Motion_Detected",
+        "property": "payload.event_type",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "motion_detected",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 380,
+        "y": 440,
+        "wires": [
+            [
+                "efb66ab1bca9e96c"
+            ]
+        ]
+    },
+    {
+        "id": "efb66ab1bca9e96c",
+        "type": "function",
+        "z": "9aa542a3646b96fc",
+        "name": "Detect Unexpected Motion",
+        "func": "let hour = new Date().getHours();\n\nif (\n    msg.payload.event_type === \"motion_detected\" &&\n    (hour < 8 || hour > 20)\n) {\n    msg.payload.event_type = \"motion_unexpected\";\n    msg.payload.severity = \"medium\";\n    msg.payload.severity_level = 3;\n    msg.payload.status = \"anomalous\";\n    msg.payload.message = \"Unexpected motion after working hours\";\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 440,
+        "wires": [
+            [
+                "06cad6acd93021ab"
+            ]
+        ]
+    },
+    {
+        "id": "3922d706a407734a",
+        "type": "inject",
+        "z": "c3bf446aae92cd9b",
+        "name": "Auto Brightness (every 9s)",
+        "props": [],
+        "repeat": "9",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "2",
+        "topic": "",
+        "x": 160,
+        "y": 120,
+        "wires": [
+            [
+                "8965f30a1cd1d166"
+            ]
+        ]
+    },
+    {
+        "id": "8965f30a1cd1d166",
+        "type": "function",
+        "z": "c3bf446aae92cd9b",
+        "name": "Generate Normal Brightness",
+        "func": "let brightness = Math.floor(Math.random() * 101); // 0-100\n\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nmsg.payload = {\n    device_id: \"light-001\",\n    device_type: \"smart_light\",\n\n    location: {\n        site: \"small-office\",\n        room: selectedRoom\n    },\n\n    event_type: \"brightness_change\",\n    value: brightness,\n\n    severity: \"low\",\n    pattern: \"normal\",\n    label: \"normal_operation\",\n\n    \"@timestamp\": new Date().toISOString(),\n    source_ip: \"192.168.1.30\",\n\n    metadata: {\n        brightness: brightness,\n        attack_level: \"none\",\n        firmware_version: \"1.0.2\",\n        battery_status: \"full\",\n        status: \"online\",\n        event_id: Math.floor(Math.random() * 1000000000)\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 120,
+        "wires": [
+            [
+                "a6b5392be1388d2d"
+            ]
+        ]
+    },
+    {
+        "id": "e9260484f7e87331",
+        "type": "debug",
+        "z": "c3bf446aae92cd9b",
+        "name": "Light Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1050,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "a6b5392be1388d2d",
+        "type": "function",
+        "z": "c3bf446aae92cd9b",
+        "name": "Normalize Light JSON",
+        "func": "const p = msg.payload || {};\n\nlet severity = (p.severity || \"low\").toLowerCase();\nconst metricValue = p.value ?? 0;\nconst eventType = p.event_type || \"brightness_change\";\n\n/* weighted room */\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst room =\n    p.location?.room ||\n    rooms[Math.floor(Math.random() * rooms.length)];\n\n/* dynamic light name */\nconst names = {\n    corridor: \"Corridor Light\",\n    reception: \"Reception Light\",\n    main_office: \"Main Office Light\",\n    meeting_room: \"Meeting Room Light\",\n    server_room: \"Server Room Light\"\n};\n\nconst device_name = names[room] || \"Smart Light\";\n\n/* Auto escalation */\nif (eventType === \"brightness_change\" && metricValue > 80) {\n    severity = \"medium\";\n}\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = map[severity] || 2;\n\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || new Date().toISOString(),\n\n    device_id: p.device_id || \"light-001\",\n    device_name: device_name,\n    device_type: \"smart_light\",\n\n    site: p.location?.site || \"small-office\",\n    room: room,\n\n    event_type: eventType,\n    category: \"lighting\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: \"brightness\",\n    metric_value: metricValue,\n    metric_unit: \"percent\",\n    threshold: 80,\n\n    source_ip: p.source_ip || \"192.168.1.30\",\n\n    status:\n        severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        ...(p.metadata || {})\n    },\n\n    message:\n        eventType === \"brightness_spike\"\n        ? \"Abnormal brightness spike detected\"\n        : eventType === \"turn_on\"\n        ? \"Light turned on\"\n        : eventType === \"turn_off\"\n        ? \"Light turned off\"\n        : metricValue > 80\n        ? \"High brightness detected\"\n        : \"Brightness updated\"\n};\n\nmsg.topic =\n`iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 120,
+        "wires": [
+            [
+                "e9260484f7e87331",
+                "5a0105b858b29497"
+            ]
+        ]
+    },
+    {
+        "id": "5a0105b858b29497",
+        "type": "mqtt out",
+        "z": "c3bf446aae92cd9b",
+        "name": "iot/small-office/smart_light/light-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1060,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "13830fb5bd4bb62d",
+        "type": "inject",
+        "z": "d638868887369a2c",
+        "name": "Set motion-003 → Normal mode",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "normal",
+        "payloadType": "str",
+        "x": 150,
+        "y": 140,
+        "wires": [
+            [
+                "8cb60e6b88967717"
+            ]
+        ]
+    },
+    {
+        "id": "8cb60e6b88967717",
+        "type": "change",
+        "z": "d638868887369a2c",
+        "name": "global.motion003_mode = payload",
+        "rules": [
+            {
+                "t": "set",
+                "p": "motion003_mode",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "x": 480,
+        "y": 140,
+        "wires": [
+            [
+                "509c6f84aa4b6a4d"
+            ]
+        ]
+    },
+    {
+        "id": "651acc6f13246167",
+        "type": "mqtt out",
+        "z": "d638868887369a2c",
+        "name": "iot/small-office/motion_sensor/motion-003/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1120,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "1ba8e92da1edc328",
+        "type": "inject",
+        "z": "d638868887369a2c",
+        "name": "Tick 003",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "7",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 300,
+        "wires": [
+            [
+                "051035e4e9acb3c0"
+            ]
+        ]
+    },
+    {
+        "id": "051035e4e9acb3c0",
+        "type": "function",
+        "z": "d638868887369a2c",
+        "name": "motion-003 Logic (unified + flood)",
+        "func": "const deviceId = \"motion-003\";\nconst deviceType = \"motion_sensor\";\n\nconst mode = global.get(\"motion003_mode\") || \"normal\";\n\nconst now = new Date();\nconst t = Date.now();\n\n/* fixed room */\nconst location = {\n    site: \"small-office\",\n    room: \"server_room\"\n};\n\n/* Flood mode */\nif (mode === \"flood\") {\n\n    let lastFlood = context.get(\"lastFlood\") || 0;\n\n    if (t - lastFlood < 800) return null;\n\n    context.set(\"lastFlood\", t);\n\n    msg.payload = {\n        device_id: deviceId,\n        device_type: deviceType,\n        location,\n        event_type: \"motion_flood\",\n        value: 1,\n        severity: \"high\",\n        pattern: \"motion_flood\",\n        label: \"attack\",\n        \"@timestamp\": now.toISOString()\n    };\n\n    return msg;\n}\n\n/* Normal mode */\n\nlet lastMotion = context.get(\"lastMotion\") || 0;\n\nlet pMotion = 0.20;     // rarer in server room\nlet cooldown = 6000;    // less frequent\n\nif (Math.random() >= pMotion) return null;\nif (t - lastMotion < cooldown) return null;\n\ncontext.set(\"lastMotion\", t);\n\nmsg.payload = {\n    device_id: deviceId,\n    device_type: deviceType,\n    location,\n    event_type: \"normal_motion\",\n    value: 1,\n    severity: \"low\",\n    pattern: \"normal_motion\",\n    label: \"normal\",\n    \"@timestamp\": now.toISOString()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 300,
+        "wires": [
+            [
+                "509c6f84aa4b6a4d"
+            ]
+        ]
+    },
+    {
+        "id": "38b54872ec5c7541",
+        "type": "debug",
+        "z": "d638868887369a2c",
+        "name": "All sensors output (full msg)",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1060,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "509c6f84aa4b6a4d",
+        "type": "function",
+        "z": "d638868887369a2c",
+        "name": "Normalize Motion Json",
+        "func": "const p = msg.payload || {};\nif (!p.device_id) return null;\n\nconst ts = p[\"@timestamp\"] || new Date().toISOString();\n\nlet severity = (p.severity || \"low\").toLowerCase();\n\nconst sevMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = sevMap[severity] || 2;\n\nconst deviceInfo = {\n    \"motion-003\": {\n        ip: \"192.168.1.63\",\n        name: \"Server Room Motion Sensor\",\n        room: \"server_room\"\n    }\n};\n\nconst info = deviceInfo[p.device_id] || {\n    ip: \"192.168.1.60\",\n    name: \"Motion Sensor\",\n    room: \"unknown\"\n};\n\nlet status =\n    severity_level >= 3\n    ? \"anomalous\"\n    : \"normal\";\n\nlet message = \"Motion detected\";\n\nif (p.pattern === \"motion_flood\") {\n    message = \"Abnormal repeated motion flood detected\";\n}\nelse if (severity_level >= 3) {\n    message = \"Suspicious motion activity detected\";\n}\nelse {\n    message = `Motion detected in ${info.room}`;\n}\n\nmsg.payload = {\n    \"@timestamp\": ts,\n\n    device_id: p.device_id,\n    device_name: info.name,\n    device_type: \"motion_sensor\",\n\n    site: \"small-office\",\n    room: info.room,\n\n    event_type: p.event_type || \"motion\",\n    category: \"security\",\n\n    severity,\n    severity_level,\n\n    metric_name: \"motion_count\",\n    metric_value: Number(p.value ?? 1),\n    metric_unit: \"event\",\n\n    threshold: 5,\n\n    source_ip: p.source_ip || info.ip,\n\n    status,\n\n    incident_id:\n        severity_level >= 3\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        ...(p.metadata || {}),\n        pattern: p.pattern || \"unknown\",\n        label: p.label || \"unknown\"\n    },\n\n    message\n};\n\nmsg.topic =\n`iot/small-office/motion_sensor/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 260,
+        "wires": [
+            [
+                "651acc6f13246167",
+                "38b54872ec5c7541"
+            ]
+        ]
+    },
+    {
+        "id": "df076662cd51bb6e",
+        "type": "inject",
+        "z": "d638868887369a2c",
+        "name": "Set motion-003 → Flood mode",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "flood",
+        "payloadType": "str",
+        "x": 150,
+        "y": 220,
+        "wires": [
+            [
+                "8cb60e6b88967717"
+            ]
+        ]
+    },
+    {
+        "id": "b3da8cb5bfe513fd",
+        "type": "inject",
+        "z": "8ba0a3ceceea8637",
+        "name": "Simulate Correct PIN",
+        "props": [],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "x": 120,
+        "y": 80,
+        "wires": [
+            [
+                "4cf45c3a359ba19d"
+            ]
+        ]
+    },
+    {
+        "id": "4cf45c3a359ba19d",
+        "type": "function",
+        "z": "8ba0a3ceceea8637",
+        "name": "Create pin_attempt event",
+        "func": "const device=\"lock-001\";\nconst now=()=>new Date().toISOString();\n\nconst lockedUntil=global.get(\"locked_until_\"+device)||0;\nif(Date.now()<lockedUntil){\n msg.payload={\n  device_id:device,\n  device_type:\"smart_lock\",\n  location:{site:\"small-office\",room:\"entrance\"},\n  event_type:\"blocked_attempt\",\n  value:0,\n  severity:\"high\",\n  \"@timestamp\":now(),\n  source_ip:\"\",\n  metadata:{reason:\"lockout_active\"}\n };\n return msg;\n}\n\nmsg.payload={\n device_id:device,\n device_type:\"smart_lock\",\n location:{site:\"small-office\",room:\"entrance\"},\n event_type:\"pin_attempt\",\n value:0,\n severity:\"info\",\n \"@timestamp\":now(),\n source_ip:\"192.0.2.\"+Math.floor(Math.random()*250),\n metadata:{success:true}\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 80,
+        "wires": [
+            [
+                "100e87082eb0b5a9",
+                "8f4a94504cc54b0c"
+            ]
+        ]
+    },
+    {
+        "id": "100e87082eb0b5a9",
+        "type": "function",
+        "z": "8ba0a3ceceea8637",
+        "name": "Create unlock event",
+        "func": "const now=()=>new Date().toISOString();\nmsg.payload={\n device_id:\"lock-001\",\n device_type:\"smart_lock\",\n location:{site:\"small-office\",room:\"entrance\"},\n event_type:\"unlock\",\n value:1,\n severity:\"info\",\n \"@timestamp\":now(),\n source_ip:\"\",\n metadata:{method:\"pin\"}\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 40,
+        "wires": [
+            [
+                "126ac4f78fb2d9d2"
+            ]
+        ]
+    },
+    {
+        "id": "8f4a94504cc54b0c",
+        "type": "function",
+        "z": "8ba0a3ceceea8637",
+        "name": "Create lock event",
+        "func": "const now=()=>new Date().toISOString();\nmsg.payload={\n device_id:\"lock-001\",\n device_type:\"smart_lock\",\n location:{site:\"small-office\",room:\"entrance\"},\n event_type:\"lock\",\n value:1,\n severity:\"info\",\n \"@timestamp\":now(),\n source_ip:\"\",\n metadata:{method:\"auto\"}\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 120,
+        "wires": [
+            [
+                "126ac4f78fb2d9d2"
+            ]
+        ]
+    },
+    {
+        "id": "126ac4f78fb2d9d2",
+        "type": "function",
+        "z": "8ba0a3ceceea8637",
+        "name": "Normalize Door JSON",
+        "func": "const p = msg.payload || {};\n\nconst severity = (p.severity || \"low\").toLowerCase();\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = map[severity] || 2;\n\nconst eventType = p.event_type || \"pin_attempt\";\n\n/* Dynamic metrics */\nlet metricName = \"attempt_count\";\nlet metricValue = p.value ?? 0;\nlet metricUnit = \"count\";\nlet threshold = 3;\n\nif (eventType === \"unlock\" || eventType === \"lock\") {\n    metricName = \"lock_state\";\n    metricUnit = \"state\";\n    threshold = 1;\n}\n\nif (eventType === \"lockout\" || eventType === \"lockout_applied\") {\n    metricName = \"lockout_duration\";\n    metricUnit = \"seconds\";\n    threshold = 300;\n}\n\n/* Fixed device mapping */\nconst deviceId = p.device_id || \"lock-001\";\n\nconst deviceMap = {\n    \"lock-001\": {\n        room: \"main_office\",\n        name: \"Main Office Lock\"\n    },\n    \"lock-002\": {\n        room: \"server_room\",\n        name: \"Server Room Lock\"\n    }\n};\n\nconst info = deviceMap[deviceId] || {\n    room: \"main_office\",\n    name: \"Smart Lock\"\n};\n\nconst room = info.room;\nconst deviceName = info.name;\n\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || new Date().toISOString(),\n\n    device_id: deviceId,\n    device_name: deviceName,\n    device_type: \"smart_lock\",\n\n    site: p.location?.site || \"small-office\",\n    room: room,\n\n    event_type: eventType,\n    category: \"authentication\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: metricName,\n    metric_value: metricValue,\n    metric_unit: metricUnit,\n    threshold: threshold,\n\n    source_ip: p.source_ip || \"192.168.1.40\",\n\n    status:\n        severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        ...(p.metadata || {})\n    },\n\n    message:\n        eventType === \"unlock\"\n        ? \"Door unlocked successfully\"\n        : eventType === \"lock\"\n        ? \"Door locked\"\n        : eventType === \"lockout\"\n        ? \"Lockout triggered after repeated failures\"\n        : eventType === \"lockout_applied\"\n        ? \"Lockout mode activated\"\n        : eventType === \"blocked_attempt\"\n        ? \"Access blocked during lockout\"\n        : \"PIN attempt detected\"\n};\n\nmsg.topic =\n`iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 120,
+        "wires": [
+            [
+                "437d1783db8c77c9",
+                "b973e4a8169a9582"
+            ]
+        ]
+    },
+    {
+        "id": "437d1783db8c77c9",
+        "type": "mqtt out",
+        "z": "8ba0a3ceceea8637",
+        "name": "iot/small-office/smart_lock/lock-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1280,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "b973e4a8169a9582",
+        "type": "debug",
+        "z": "8ba0a3ceceea8637",
+        "name": "SmartLock Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1010,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "b9befdfb8e2c3b0d",
+        "type": "mqtt out",
+        "z": "1299a00587559526",
+        "name": "iot/small-office/temperature_sensor/temp-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 990,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "9d3bebcccd512326",
+        "type": "function",
+        "z": "1299a00587559526",
+        "name": "Normalization ",
+        "func": "let temp = msg.payload;\n\nif (typeof temp !== \"number\") {\n    node.error(\"Temperature value is not numeric\");\n    return null;\n}\n\nlet eventType = \"\";\nlet severity = \"\";\n\nif (temp <= 26) {\n    eventType = \"temperature_normal\";\n    severity = \"info\";\n}\nelse if (temp <= 30) {\n    eventType = \"temperature_warning\";\n    severity = \"medium\";\n}\nelse if (temp <= 36) {\n    eventType = \"temperature_high\";\n    severity = \"high\";\n}\nelse {\n    eventType = \"temperature_spike\";\n    severity = \"critical\";\n}\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = map[severity];\n\nmsg.payload = {\n    \"@timestamp\": new Date().toISOString(),\n\n    device_id: \"temp-001\",\n    device_name: \"Server Room Temperature Sensor\",\n    device_type: \"temperature_sensor\",\n\n    site: \"small-office\",\n    room: \"server_room\",\n\n    event_type: eventType,\n    category: \"environment\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: \"temperature\",\n    metric_value: Number(temp.toFixed(2)),\n    metric_unit: \"celsius\",\n    threshold: 30,\n\n    source_ip: \"192.168.1.50\",\n\n    status:\n        severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        firmware: \"v1.0\",\n        battery: 90,\n        sensor_health: \"good\"\n    },\n\n    message:\n        eventType === \"temperature_spike\"\n        ? \"Critical server room overheating detected\"\n        : eventType === \"temperature_high\"\n        ? \"High server room temperature detected\"\n        : eventType === \"temperature_warning\"\n        ? \"Temperature rising above safe range\"\n        : \"Temperature normal\"\n};\n\nmsg.topic =\n`iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 160,
+        "wires": [
+            [
+                "ac0ed1b9832ed5c1",
+                "b9befdfb8e2c3b0d"
+            ]
+        ]
+    },
+    {
+        "id": "ac0ed1b9832ed5c1",
+        "type": "debug",
+        "z": "1299a00587559526",
+        "name": "Temperature Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "79f893ebeb5eca12",
+        "type": "function",
+        "z": "1299a00587559526",
+        "name": "Generate Temperature ",
+        "func": "// ==============================\n// Smart Temperature Simulation\n// ==============================\n\nlet lastTemp = context.get(\"lastTemp\") || 23;\nlet state = context.get(\"state\") || \"normal\";\nlet stateUntil = context.get(\"stateUntil\") || 0;\n\nlet now = Date.now();\n\n// ----- Decide state changes (rare events) -----\nif (state === \"normal\") {\n\n    // 3% chance AC issue (gradual rise)\n    if (Math.random() < 0.03) {\n        state = \"heating\";\n        stateUntil = now + (30000 + Math.random() * 40000); // 30–70 sec\n    }\n\n    // 1% chance fire spike (very rare)\n    if (Math.random() < 0.01) {\n        state = \"fire\";\n        stateUntil = now + 10000; // 10 sec fire window\n    }\n}\n\n// ----- Apply behavior per state -----\nif (state === \"heating\") {\n    lastTemp += 0.2 + Math.random() * 0.3; // gradual rise\n}\n\nelse if (state === \"fire\") {\n    lastTemp += 3 + Math.random() * 5; // big spike\n}\n\nelse {\n    // normal fluctuation\n    lastTemp += (Math.random() * 0.4 - 0.2);\n}\n\n// reset state when time ends\nif (now > stateUntil) {\n    state = \"normal\";\n}\n\n// keep temp realistic bounds\nif (lastTemp < 18) lastTemp = 18;\nif (lastTemp > 80) lastTemp = 80;\n\n// save context\ncontext.set(\"lastTemp\", lastTemp);\ncontext.set(\"state\", state);\ncontext.set(\"stateUntil\", stateUntil);\n\nmsg.payload = lastTemp;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 160,
+        "wires": [
+            [
+                "9d3bebcccd512326"
+            ]
+        ]
+    },
+    {
+        "id": "7dd71faa3b381a5c",
+        "type": "inject",
+        "z": "1299a00587559526",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "6",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "num",
+        "x": 150,
+        "y": 160,
+        "wires": [
+            [
+                "79f893ebeb5eca12"
+            ]
+        ]
+    },
+    {
+        "id": "4de0503094cab0b7",
+        "type": "debug",
+        "z": "43d64bf7423f98cf",
+        "name": "Master_iot_output",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1030,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "6d196f8aa767b278",
+        "type": "function",
+        "z": "43d64bf7423f98cf",
+        "name": "Rate Limit",
+        "func": "/* ==============================\n   RATE LIMIT (FULL REPLACEMENT)\n============================== */\n\nconst key = msg.topic;\nconst last = flow.get(\"last_\" + key);\nconst now = Date.now();\n\nif (!msg.payload.metadata) {\n    msg.payload.metadata = {};\n}\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nif (last && (now - last) < 2000) {\n\n    msg.payload.metadata.rate_flag = true;\n    msg.payload.metadata.rate_window_ms = 2000;\n    msg.payload.metadata.rate_anomaly = \"high_rate\";\n\n    const order = [\"info\",\"low\",\"medium\",\"high\",\"critical\"];\n    let idx = order.indexOf(msg.payload.severity || \"low\");\n\n    if (idx >= 0 && idx < order.length - 1) {\n        msg.payload.severity = order[idx + 1];\n    }\n\n    msg.payload.severity_level =\n        map[msg.payload.severity] || 2;\n\n    msg.payload.status =\n        msg.payload.severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\";\n}\n\nflow.set(\"last_\" + key, now);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "71d522ee023f6937"
+            ]
+        ]
+    },
+    {
+        "id": "b4c916ec9525e2cc",
+        "type": "function",
+        "z": "43d64bf7423f98cf",
+        "name": "Validate Schema",
+        "func": "/* ==============================\n   VALIDATE SCHEMA (FULL REPLACEMENT)\n============================== */\n\nconst requiredFields = [\n    \"@timestamp\",\n    \"device_id\",\n    \"device_name\",\n    \"device_type\",\n    \"site\",\n    \"room\",\n    \"event_type\",\n    \"category\",\n    \"severity\",\n    \"severity_level\",\n    \"status\",\n    \"metric_name\",\n    \"metric_value\",\n    \"metric_unit\",\n    \"threshold\",\n    \"source_ip\",\n    \"message\"\n];\n\nfor (let field of requiredFields) {\n    if (!msg.payload.hasOwnProperty(field)) {\n        node.error(\"Missing field: \" + field);\n        return null;\n    }\n}\n\nif (isNaN(Number(msg.payload.metric_value))) {\n    node.error(\"metric_value must be numeric\");\n    return null;\n}\n\nconst allowedSeverity = [\n    \"info\",\n    \"low\",\n    \"medium\",\n    \"high\",\n    \"critical\"\n];\n\nif (!allowedSeverity.includes(msg.payload.severity)) {\n    node.error(\"Invalid severity value\");\n    return null;\n}\n\nconst allowedStatus = [\n    \"normal\",\n    \"anomalous\"\n];\n\nif (!allowedStatus.includes(msg.payload.status)) {\n    node.error(\"Invalid status value\");\n    return null;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 770,
+        "y": 360,
+        "wires": [
+            [
+                "d32bc60f296aa84f",
+                "4de0503094cab0b7"
+            ]
+        ]
+    },
+    {
+        "id": "fb30c610e5f9bdea",
+        "type": "mqtt in",
+        "z": "43d64bf7423f98cf",
+        "name": "",
+        "topic": "iot/#",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "c7d14c9e9a34e88b",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 360,
+        "wires": [
+            [
+                "6d196f8aa767b278"
+            ]
+        ]
+    },
+    {
+        "id": "71d522ee023f6937",
+        "type": "function",
+        "z": "43d64bf7423f98cf",
+        "name": "Normalize Logs",
+        "func": "let p = msg.payload || {};\n\nlet device_id = p.device_id || \"unknown\";\nlet device_type = p.device_type || \"unknown\";\nlet event_type = p.event_type || \"unknown\";\n\n/* ==============================\n   UPDATED DEVICE MAPS\n============================== */\n\nlet roomMap = {\n    \"light-001\": \"main_office\",\n\n    \"lock-001\": \"main_office\",\n    \"lock-002\": \"server_room\",\n\n    \"temp-001\": \"server_room\",\n\n    \"cam-001\": \"corridor\",\n\n    \"motion-001\": \"reception\",\n    \"motion-002\": \"corridor\",\n    \"motion-003\": \"server_room\"\n};\n\nlet nameMap = {\n    \"light-001\": \"Main Office Light\",\n\n    \"lock-001\": \"Main Office Lock\",\n    \"lock-002\": \"Server Room Lock\",\n\n    \"temp-001\": \"Server Room Temperature Sensor\",\n\n    \"cam-001\": \"Corridor Camera\",\n\n    \"motion-001\": \"Reception Motion Sensor\",\n    \"motion-002\": \"Corridor Motion Sensor\",\n    \"motion-003\": \"Server Room Motion Sensor\"\n};\n\nlet ipMap = {\n    \"light-001\": \"192.168.1.30\",\n    \"lock-001\": \"192.168.1.40\",\n    \"lock-002\": \"192.168.1.41\",\n    \"temp-001\": \"192.168.1.50\",\n    \"cam-001\": \"192.168.1.20\",\n    \"motion-001\": \"192.168.1.61\",\n    \"motion-002\": \"192.168.1.62\",\n    \"motion-003\": \"192.168.1.63\"\n};\n\n/* ==============================\n   PRESERVE SENSOR DATA\n============================== */\n\nlet room = p.room || roomMap[device_id] || \"unknown\";\nlet device_name = p.device_name || nameMap[device_id] || device_id;\nlet source_ip = p.source_ip || ipMap[device_id] || \"192.168.1.10\";\n\n/* ==============================\n   CATEGORY\n============================== */\n\nlet category = p.category || \"general\";\n\nif (category === \"general\") {\n\n    if (device_type.includes(\"lock\")) {\n        category = \"authentication\";\n    }\n\n    else if (device_type.includes(\"camera\")) {\n        category = \"surveillance\";\n    }\n\n    else if (device_type.includes(\"motion\")) {\n        category = \"security\";\n    }\n\n    else if (device_type.includes(\"temperature\")) {\n        category = \"environment\";\n    }\n\n    else if (device_type.includes(\"light\")) {\n        category = \"lighting\";\n    }\n}\n\n/* ==============================\n   METRICS\n============================== */\n\nlet metric_name = p.metric_name || \"value\";\nlet metric_value = p.metric_value ?? 0;\nlet metric_unit = p.metric_unit || \"unit\";\nlet threshold = p.threshold ?? 0;\n\n/* backward compatibility */\nif (p.metrics && p.metrics.value !== undefined) {\n    metric_value = p.metrics.value;\n}\n\nif (p.metrics && p.metrics.unit) {\n    metric_unit = p.metrics.unit;\n}\n\n/* default metrics */\nif (metric_name === \"value\") {\n\n    if (category === \"lighting\") {\n        metric_name = \"brightness\";\n        metric_unit = \"percent\";\n        threshold = 80;\n    }\n\n    else if (category === \"environment\") {\n        metric_name = \"temperature\";\n        metric_unit = \"celsius\";\n        threshold = 30;\n    }\n\n    else if (category === \"security\") {\n        metric_name = \"motion_count\";\n        metric_unit = \"event\";\n        threshold = 5;\n    }\n\n    else if (category === \"surveillance\") {\n        metric_name = \"event_count\";\n        metric_unit = \"event\";\n        threshold = 1;\n    }\n\n    else if (category === \"authentication\") {\n        metric_name = \"attempt_count\";\n        metric_unit = \"count\";\n        threshold = 3;\n    }\n}\n\n/* ==============================\n   SEVERITY\n============================== */\n\nlet severity = p.severity || \"low\";\nlet severity_level = p.severity_level || 2;\n\nif (!p.severity) {\n\n    if (\n        event_type.includes(\"spike\") ||\n        event_type.includes(\"flood\")\n    ) {\n        severity = \"high\";\n    }\n\n    else if (\n        event_type.includes(\"warning\") ||\n        event_type.includes(\"pin_attempt\")\n    ) {\n        severity = \"medium\";\n    }\n\n    else if (\n        event_type.includes(\"lockout\")\n    ) {\n        severity = \"critical\";\n    }\n\n    else if (\n        event_type.includes(\"normal\")\n    ) {\n        severity = \"info\";\n    }\n\n    else {\n        severity = \"low\";\n    }\n}\n\nconst sevMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nseverity_level = sevMap[severity] || 2;\n\n/* ==============================\n   STATUS\n============================== */\n\nlet status =\n    p.status ||\n    (severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\");\n\n/* ==============================\n   MESSAGE\n============================== */\n\nlet message = p.message || \"\";\n\nif (!message) {\n\n    if (category === \"lighting\") {\n        message =\n            event_type.includes(\"spike\")\n            ? \"Abnormal brightness spike detected in \" + room\n            : \"Lighting activity detected in \" + room;\n    }\n\n    else if (category === \"surveillance\") {\n        message =\n            \"Camera event detected in \" + room;\n    }\n\n    else if (category === \"environment\") {\n        message =\n            \"Temperature reading in \" +\n            room +\n            \": \" +\n            metric_value +\n            \" C\";\n    }\n\n    else if (category === \"authentication\") {\n        message =\n            \"Access event detected at \" + room;\n    }\n\n    else if (category === \"security\") {\n        message =\n            \"Motion detected in \" + room;\n    }\n\n    else {\n        message =\n            device_type + \" reported \" + event_type;\n    }\n}\n\n/* ==============================\n   INCIDENT ID\n============================== */\n\nlet incident_id =\n    p.incident_id ||\n    (\n        severity_level >= 3\n        ? \"INC-\" +\n          Date.now() +\n          \"-\" +\n          Math.floor(Math.random() * 9999)\n        : null\n    );\n\n/* ==============================\n   FINAL OUTPUT\n============================== */\n\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || new Date().toISOString(),\n\n    device_id: device_id,\n    device_name: device_name,\n    device_type: device_type,\n\n    site: p.site || \"small-office\",\n    room: room,\n\n    event_type: event_type,\n    category: category,\n\n    severity: severity,\n    severity_level: severity_level,\n    status: status,\n\n    metric_name: metric_name,\n    metric_value: Number(metric_value),\n    metric_unit: metric_unit,\n    threshold: threshold,\n\n    source_ip: source_ip,\n\n    incident_id: incident_id,\n\n    metadata: p.metadata || {},\n\n    message: message\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 360,
+        "wires": [
+            [
+                "b4c916ec9525e2cc"
+            ]
+        ]
+    },
+    {
+        "id": "d32bc60f296aa84f",
+        "type": "http request",
+        "z": "43d64bf7423f98cf",
+        "name": "",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://elasticsearch:9200/iot-events/_doc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "basic",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 1090,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a8e79ef0b84a6e38",
+        "type": "inject",
+        "z": "fdf181ef1f696776",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"count\":50,\"interval_ms\":100}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 60,
+        "wires": [
+            [
+                "ceb5b68608c2e9b2"
+            ]
+        ]
+    },
+    {
+        "id": "ceb5b68608c2e9b2",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "cam_bruteforce_attack",
+        "func": "msg.device_id = \"cam1\";\nmsg.device_type = \"camera\";\nmsg.event_type = \"login_failed\";\nmsg.severity = \"high\";\nmsg.source_ip = \"192.168.1.50\";\nmsg.room = \"hallway\";\n\nmsg.metadata = {\n    attempts: 10\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 60,
+        "wires": [
+            [
+                "070a8a51b2c5b834"
+            ]
+        ]
+    },
+    {
+        "id": "4566ee4d1d854a87",
+        "type": "mqtt out",
+        "z": "fdf181ef1f696776",
+        "name": "iot/devices/cam1/logs",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1460,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "070a8a51b2c5b834",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "Unified Formatter",
+        "func": "const now = new Date().toISOString();\n\nconst severityMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nlet severity = (msg.severity || \"low\").toLowerCase();\n\nmsg.payload = {\n    \"@timestamp\": now,\n    device_id: msg.device_id || \"unknown\",\n    device_name: msg.device_name || \"Device\",\n    device_type: msg.device_type || \"sensor\",\n    site: \"lab1\",\n    room: msg.room || \"unknown\",\n    event_type: msg.event_type,\n    category: \"security\",\n    severity: severity,\n    severity_level: severityMap[severity] || 2,\n    metric_name: \"event_count\",\n    metric_value: 1,\n    source_ip: msg.source_ip || \"192.168.1.1\",\n    status: severityMap[severity] >= 3 ? \"anomalous\" : \"normal\",\n    metadata: msg.metadata || {},\n    message: msg.event_type + \" detected\"\n};\n\nmsg.topic = `iot/lab1/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1210,
+        "y": 220,
+        "wires": [
+            [
+                "4566ee4d1d854a87",
+                "d93b0cab26309460"
+            ]
+        ]
+    },
+    {
+        "id": "6bf27b674a7518ee",
+        "type": "inject",
+        "z": "fdf181ef1f696776",
+        "name": "start_takeover_attack",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 180,
+        "y": 140,
+        "wires": [
+            [
+                "1d060e5e07aeb1d3"
+            ]
+        ]
+    },
+    {
+        "id": "1d060e5e07aeb1d3",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "cam1_takeover_timing",
+        "func": "let timings = [2500, 1000, 4000, 200]; \nlet index = flow.get(\"takeover_timing_index\") || 0;\n\n// apply timing to msg\nmsg.delay = timings[index];\n\n// move to next timing\nindex = (index + 1) % timings.length;\nflow.set(\"takeover_timing_index\", index);\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 140,
+        "wires": [
+            [
+                "afebbe9f07b0fd5e"
+            ]
+        ]
+    },
+    {
+        "id": "afebbe9f07b0fd5e",
+        "type": "delay",
+        "z": "fdf181ef1f696776",
+        "name": "takeover_delay",
+        "pauseType": "delayv",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 640,
+        "y": 140,
+        "wires": [
+            [
+                "5541df776f25e4e2"
+            ]
+        ]
+    },
+    {
+        "id": "5541df776f25e4e2",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "cam1_takeover_attack",
+        "func": "msg.device_id = \"cam1\";\nmsg.device_type = \"camera\";\nmsg.event_type = \"device_takeover\";\nmsg.severity = \"critical\";\nmsg.source_ip = \"192.168.1.50\";\nmsg.room = \"front_door\";\n\nmsg.metadata = {\n    attack: \"takeover\",\n    phase: flow.get(\"phase\") || 1\n};\n\n// update phase\nlet phase = flow.get(\"phase\") || 1;\nphase = phase + 1;\nif (phase > 4) phase = 1;\nflow.set(\"phase\", phase);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 140,
+        "wires": [
+            [
+                "070a8a51b2c5b834"
+            ]
+        ]
+    },
+    {
+        "id": "aa0d6943027acd6f",
+        "type": "inject",
+        "z": "fdf181ef1f696776",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 130,
+        "y": 220,
+        "wires": [
+            [
+                "699f6e28db330ed2"
+            ]
+        ]
+    },
+    {
+        "id": "699f6e28db330ed2",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "cam1_motion_replay_attack",
+        "func": "msg.device_id = \"motion1\";\nmsg.device_type = \"motion_sensor\";\nmsg.event_type = \"motion_replay\";\nmsg.severity = \"medium\";\nmsg.source_ip = \"192.168.1.77\";\nmsg.room = \"hallway\";\n\n\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 220,
+        "wires": [
+            [
+                "070a8a51b2c5b834"
+            ]
+        ]
+    },
+    {
+        "id": "3f43dc995f7962c2",
+        "type": "function",
+        "z": "fdf181ef1f696776",
+        "name": "cam_motion_injection_attack",
+        "func": "msg.device_id = \"cam1\";\nmsg.device_type = \"camera\";\nmsg.event_type = \"motion_injected\";\nmsg.severity = \"high\";\nmsg.source_ip = \"192.168.1.10\";\nmsg.room = \"entrance\";\n\nmsg.metadata = {\n    motion_level: Math.floor(Math.random() * 40) + 60\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 300,
+        "wires": [
+            [
+                "070a8a51b2c5b834"
+            ]
+        ]
+    },
+    {
+        "id": "5c11c5069ac4d2e0",
+        "type": "inject",
+        "z": "fdf181ef1f696776",
+        "name": "start_motion_injection",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 180,
+        "y": 300,
+        "wires": [
+            [
+                "3f43dc995f7962c2"
+            ]
+        ]
+    },
+    {
+        "id": "d93b0cab26309460",
+        "type": "debug",
+        "z": "fdf181ef1f696776",
+        "name": "Camera Attacks",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1420,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "712923a3f4106b83",
+        "type": "inject",
+        "z": "3697c91fd2ebda22",
+        "name": "Manual Brightness Spike",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 260,
+        "wires": [
+            [
+                "6f4df3417025a080"
+            ]
+        ]
+    },
+    {
+        "id": "6f4df3417025a080",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Generate Brightness Spike",
+        "func": "// previous normal brightness (simulated)\nlet oldValue = Math.floor(Math.random() * 40) + 1;\n\n// abnormal spike value\nlet newValue = Math.floor(Math.random() * 40) + 110;\n\n/* random room */\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nmsg.payload = {\n    device_id: \"light-001\",\n    device_type: \"smart_light\",\n\n    location: {\n        site: \"small-office\",\n        room: selectedRoom\n    },\n\n    event_type: \"brightness_spike\",\n    value: newValue,\n\n    severity: \"high\",\n    pattern: \"spike\",\n    label: \"abnormal_behavior\",\n\n    \"@timestamp\": new Date().toISOString(),\n    source_ip: \"192.168.1.30\",\n\n    metadata: {\n        old_value: oldValue,\n        new_value: newValue,\n        diff: newValue - oldValue,\n        attack_level: \"potential\",\n        firmware_version: \"1.0.2\",\n        battery_status: \"full\",\n        status: \"online\",\n        event_id: Math.floor(Math.random() * 999999999)\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 260,
+        "wires": [
+            [
+                "4ab2947c000971b7"
+            ]
+        ]
+    },
+    {
+        "id": "c976b472953e4493",
+        "type": "inject",
+        "z": "3697c91fd2ebda22",
+        "name": "Fast Toggle (manual trigger)",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 160,
+        "y": 400,
+        "wires": [
+            [
+                "e18fd47a1e81e0a7"
+            ]
+        ]
+    },
+    {
+        "id": "e18fd47a1e81e0a7",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Generate Fast Toggle Burst (6 msgs)",
+        "func": "let events = [];\nlet now = new Date().toISOString();\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\nrooms[Math.floor(Math.random() * rooms.length)];\n\nfor (let i = 0; i < 6; i++) {\n    let toggle = (i % 2 === 0) ? \"turn_on\" : \"turn_off\";\n    let brightness = toggle === \"turn_on\"\n        ? Math.floor(Math.random() * 40) + 10\n        : 0;\n\n    events.push({\n        device_id: \"light-001\",\n        device_type: \"smart_light\",\n\n        location: {\n            site: \"small-office\",\n            room: selectedRoom\n        },\n\n        event_type: toggle,\n        value: brightness,\n\n        severity: \"medium\",\n        pattern: \"burst\",\n        label: \"abnormal_behavior\",\n\n        \"@timestamp\": now,\n        source_ip: \"192.168.1.30\",\n\n        metadata: {\n            brightness: brightness,\n            attack_level: \"potential_fast_toggle\",\n            firmware_version: \"1.0.2\",\n            battery_status: \"full\",\n            status: \"online\",\n            event_id: Math.floor(Math.random() * 999999999)\n        }\n    });\n}\n\nmsg.payload = events;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 400,
+        "wires": [
+            [
+                "6cf72ef08a4603d7"
+            ]
+        ]
+    },
+    {
+        "id": "a98a2063708e0f62",
+        "type": "debug",
+        "z": "3697c91fd2ebda22",
+        "name": "Light Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1270,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "6cf72ef08a4603d7",
+        "type": "split",
+        "z": "3697c91fd2ebda22",
+        "name": "split array -> msgs",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": "1",
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "property": "payload",
+        "x": 730,
+        "y": 400,
+        "wires": [
+            [
+                "4ab2947c000971b7"
+            ]
+        ]
+    },
+    {
+        "id": "4ab2947c000971b7",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Normalize Light JSON",
+        "func": "const p = msg.payload || {};\n\nlet severity = (p.severity || \"low\").toLowerCase();\nconst metricValue = p.value ?? 0;\nconst eventType = p.event_type || \"brightness_change\";\n\n/* weighted room */\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst room =\n    p.location?.room ||\n    rooms[Math.floor(Math.random() * rooms.length)];\n\n/* dynamic light name */\nconst names = {\n    corridor: \"Corridor Light\",\n    reception: \"Reception Light\",\n    main_office: \"Main Office Light\",\n    meeting_room: \"Meeting Room Light\",\n    server_room: \"Server Room Light\"\n};\n\nconst device_name = names[room] || \"Smart Light\";\n\n/* Auto escalation */\nif (eventType === \"brightness_change\" && metricValue > 80) {\n    severity = \"medium\";\n}\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = map[severity] || 2;\n\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || new Date().toISOString(),\n\n    device_id: p.device_id || \"light-001\",\n    device_name: device_name,\n    device_type: \"smart_light\",\n\n    site: p.location?.site || \"small-office\",\n    room: room,\n\n    event_type: eventType,\n    category: \"lighting\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: \"brightness\",\n    metric_value: metricValue,\n    metric_unit: \"percent\",\n    threshold: 80,\n\n    source_ip: p.source_ip || \"192.168.1.30\",\n\n    status:\n        severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        ...(p.metadata || {})\n    },\n\n    message:\n        eventType === \"brightness_spike\"\n        ? \"Abnormal brightness spike detected\"\n        : eventType === \"turn_on\"\n        ? \"Light turned on\"\n        : eventType === \"turn_off\"\n        ? \"Light turned off\"\n        : metricValue > 80\n        ? \"High brightness detected\"\n        : \"Brightness updated\"\n};\n\nmsg.topic =\n`iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1000,
+        "y": 260,
+        "wires": [
+            [
+                "a98a2063708e0f62",
+                "a680e928f795095e"
+            ]
+        ]
+    },
+    {
+        "id": "a680e928f795095e",
+        "type": "mqtt out",
+        "z": "3697c91fd2ebda22",
+        "name": "iot/small-office/smart_light/light-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1340,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "cd52a3b4e6e7a4e2",
+        "type": "inject",
+        "z": "3697c91fd2ebda22",
+        "name": "Unauthorized Access (manual)",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 140,
+        "wires": [
+            [
+                "ea5d5cdfeae85fd2"
+            ]
+        ]
+    },
+    {
+        "id": "ea5d5cdfeae85fd2",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Generate Unauthorized Light Access",
+        "func": "\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nmsg.payload = {\n    device_id: \"light-001\",\n    device_type: \"smart_light\",\n\n    location: {\n        site: \"small-office\",\n        room: selectedRoom\n    },\n\n    event_type: \"brightness_change\",\n    value: Math.floor(Math.random() * 80),\n\n    severity: \"high\",\n    pattern: \"unauthorized\",\n    label: \"unauthorized_access\",\n\n    \"@timestamp\": new Date().toISOString(),\n\n    source_ip: \"192.168.1.200\",\n\n    metadata: {\n        attack_level: \"unauthorized\",\n        note: \"unknown source controlling device\"\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 140,
+        "wires": [
+            [
+                "4ab2947c000971b7"
+            ]
+        ]
+    },
+    {
+        "id": "849d8acaa036f431",
+        "type": "inject",
+        "z": "3697c91fd2ebda22",
+        "name": "Night Activity (manual)",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 520,
+        "wires": [
+            [
+                "2f6e03479cd56ee1"
+            ]
+        ]
+    },
+    {
+        "id": "2f6e03479cd56ee1",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Generate Suspicious Night Activity",
+        "func": "const rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nlet nightTime = new Date();\nnightTime.setHours(3, 15, 0);\n\nmsg.payload = {\n    device_id: \"light-001\",\n    device_type: \"smart_light\",\n\n    location: {\n        site: \"small-office\",\n        room: selectedRoom\n    },\n\n    event_type: \"brightness_change\",\n    value: Math.floor(Math.random() * 60),\n\n    severity: \"medium\",\n    pattern: \"night_activity\",\n    label: \"suspicious_behavior\",\n\n    \"@timestamp\": nightTime.toISOString(),\n\n    source_ip: \"192.168.1.30\",\n\n    metadata: {\n        attack_level: \"night_activity\",\n        note: \"activity outside working hours\"\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 520,
+        "wires": [
+            [
+                "4ab2947c000971b7"
+            ]
+        ]
+    },
+    {
+        "id": "9e50906b4645f089",
+        "type": "inject",
+        "z": "3697c91fd2ebda22",
+        "name": "Replay Attack (manual)",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 60,
+        "wires": [
+            [
+                "726e3a11ea68f773"
+            ]
+        ]
+    },
+    {
+        "id": "726e3a11ea68f773",
+        "type": "function",
+        "z": "3697c91fd2ebda22",
+        "name": "Generate Replay Attack",
+        "func": "let storedBrightness = flow.get(\"stored_brightness\");\n\nif (storedBrightness === undefined) {\n    storedBrightness = Math.floor(Math.random() * 100);\n    flow.set(\"stored_brightness\", storedBrightness);\n}\n\nlet oldTime = new Date(\n    Date.now() - (Math.floor(Math.random() * 60) + 30) * 1000\n).toISOString();\n\nconst rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nmsg.payload = {\n    device_id: \"light-001\",\n    device_type: \"smart_light\",\n\n    location: {\n        site: \"small-office\",\n        room: selectedRoom\n    },\n\n    event_type: \"brightness_change\",\n    value: storedBrightness,\n\n    severity: \"medium\",\n    pattern: \"replay\",\n    label: \"replay_attack\",\n\n    \"@timestamp\": oldTime,\n\n    source_ip: \"192.168.1.30\",\n\n    metadata: {\n        replay: true,\n        original_value: storedBrightness,\n        note: \"reused old command\"\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 60,
+        "wires": [
+            [
+                "4ab2947c000971b7"
+            ]
+        ]
+    },
+    {
+        "id": "c0c9ff4017131fc9",
+        "type": "inject",
+        "z": "be59a8332608e6fc",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 200,
+        "wires": [
+            [
+                "e4e5bd644941427c"
+            ]
+        ]
+    },
+    {
+        "id": "e4e5bd644941427c",
+        "type": "function",
+        "z": "be59a8332608e6fc",
+        "name": "motion_flood_logic",
+        "func": "const rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nlet events = [];\n\nfor (let i = 0; i < 6; i++) {\n\n    const selectedRoom =\n        rooms[Math.floor(Math.random() * rooms.length)];\n\n    events.push({\n        device_id: \"motion1\",\n        device_type: \"motion_sensor\",\n        event_type: \"motion_flood\",\n        severity: \"high\",\n        source_ip: \"192.168.1.77\",\n        room: selectedRoom,\n\n        \"@timestamp\": new Date(Date.now() + i * 100).toISOString(),\n\n        metadata: {\n            rate: \"high\",\n            burst: true,\n            sequence: i + 1\n        }\n    });\n}\n\nmsg.payload = events;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 200,
+        "wires": [
+            [
+                "c53eb76ba271f09e"
+            ]
+        ]
+    },
+    {
+        "id": "25860bc13310d285",
+        "type": "mqtt out",
+        "z": "be59a8332608e6fc",
+        "name": "",
+        "topic": "iot/devices/motion1/logs",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1050,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "2cced45115445e56",
+        "type": "function",
+        "z": "be59a8332608e6fc",
+        "name": "Unified Formatter",
+        "func": "const now = new Date().toISOString();\n\nconst severityMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst p = msg.payload || {};\n\nlet severity = (p.severity || \"low\").toLowerCase();\n\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || now,\n\n    device_id: p.device_id || \"unknown\",\n    device_name: \"Motion Sensor\",\n    device_type: p.device_type || \"motion_sensor\",\n\n    site: \"lab1\",\n    room: p.room || \"unknown\",\n\n    event_type: p.event_type || \"motion\",\n    category: \"security\",\n\n    severity: severity,\n    severity_level: severityMap[severity] || 2,\n\n    metric_name: \"event_count\",\n    metric_value: 1,\n\n    source_ip: p.source_ip || \"192.168.1.1\",\n\n    status:\n        severityMap[severity] >= 3\n            ? \"anomalous\"\n            : \"normal\",\n\n    metadata: p.metadata || {},\n\n    message:\n        p.event_type === \"motion_flood\"\n            ? \"High-frequency motion flood detected\"\n            : p.event_type === \"data_suppression\"\n            ? \"Motion data suppression detected\"\n            : (p.event_type || \"event\") + \" detected\"\n};\n\nmsg.topic = `iot/lab1/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 810,
+        "y": 340,
+        "wires": [
+            [
+                "25860bc13310d285",
+                "f35f806c01865392"
+            ]
+        ]
+    },
+    {
+        "id": "cc4e0dc378ba4df8",
+        "type": "inject",
+        "z": "be59a8332608e6fc",
+        "name": "trigger_suppression",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 120,
+        "y": 420,
+        "wires": [
+            [
+                "b50c86ea0bc46789"
+            ]
+        ]
+    },
+    {
+        "id": "b50c86ea0bc46789",
+        "type": "function",
+        "z": "be59a8332608e6fc",
+        "name": "motion1_suppression_attack",
+        "func": "const rooms = [\n    \"corridor\",\n    \"reception\",\n    \"main_office\",\n    \"meeting_room\",\n    \"server_room\"\n];\n\nconst selectedRoom =\n    rooms[Math.floor(Math.random() * rooms.length)];\n\nmsg.payload = {\n    device_id: \"motion1\",\n    device_type: \"motion_sensor\",\n    event_type: \"data_suppression\",\n    severity: \"high\",\n    source_ip: \"192.168.1.99\",\n    room: selectedRoom,\n\n    \"@timestamp\": new Date().toISOString(),\n\n    metadata: {\n        dropped_events: Math.floor(Math.random() * 10) + 5,\n        reason: \"signal_block\"\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 420,
+        "wires": [
+            [
+                "2cced45115445e56"
+            ]
+        ]
+    },
+    {
+        "id": "c53eb76ba271f09e",
+        "type": "split",
+        "z": "be59a8332608e6fc",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "property": "payload",
+        "x": 630,
+        "y": 220,
+        "wires": [
+            [
+                "2cced45115445e56"
+            ]
+        ]
+    },
+    {
+        "id": "f35f806c01865392",
+        "type": "debug",
+        "z": "be59a8332608e6fc",
+        "name": "attack sensor output (full msg)",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1030,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "5234949e4220254a",
+        "type": "inject",
+        "z": "b00939799c682670",
+        "name": "Trigger Temp Attack",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 220,
+        "y": 180,
+        "wires": [
+            [
+                "1778da8572fb9f78"
+            ]
+        ]
+    },
+    {
+        "id": "1778da8572fb9f78",
+        "type": "function",
+        "z": "b00939799c682670",
+        "name": "Attack Generator",
+        "func": "let attackType = Math.floor(Math.random() * 3);\n\n// common data\nmsg.device_id = \"temp1\";\nmsg.device_name = \"Server Room Sensor\";\nmsg.device_type = \"temperature_sensor\";\n\nmsg.room = \"server_room\";\n\nif (attackType === 0) {\n    // Replay Attack\n    let oldTime = new Date(Date.now() - 60000).toISOString();\n    let value = Math.floor(Math.random() * 10) + 20;\n\n    msg.event_type = \"temperature_replay\";\n    msg.severity = \"high\";\n    msg.source_ip = \"192.168.1.60\";\n\n    msg.metadata = {\n        replayed_value: value,\n        original_timestamp: oldTime,\n        replay: true\n    };\n\n} else if (attackType === 1) {\n    // Freezing Attack\n    let normalTemp = Math.floor(Math.random() * 10) + 20;\n    let freezingTemp = Math.floor(Math.random() * 5) - 2;\n\n    msg.event_type = \"temperature_freeze\";\n    msg.severity = \"high\";\n    msg.source_ip = \"192.168.1.45\";\n\n    msg.metadata = {\n        normal_temp: normalTemp,\n        freezing_temp: freezingTemp,\n        diff: normalTemp - freezingTemp\n    };\n\n} else {\n    // Spike Attack\n    let oldTemp = Math.floor(Math.random() * 10) + 20;\n    let newTemp = oldTemp + Math.floor(Math.random() * 20) + 10;\n\n    msg.event_type = \"temperature_spike\";\n    msg.severity = \"critical\";\n    msg.source_ip = \"192.168.1.40\";\n\n    msg.metadata = {\n        old: oldTemp,\n        new: newTemp,\n        diff: newTemp - oldTemp\n    };\n}\n\nmsg[\"@timestamp\"] = new Date().toISOString();\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 220,
+        "wires": [
+            [
+                "b434fb7c070fffa8"
+            ]
+        ]
+    },
+    {
+        "id": "269ca85b1323da57",
+        "type": "mqtt out",
+        "z": "b00939799c682670",
+        "name": "",
+        "topic": "iot/devices/temp1/logs",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1000,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "b434fb7c070fffa8",
+        "type": "function",
+        "z": "b00939799c682670",
+        "name": "Unified Formatter",
+        "func": "const now = new Date().toISOString();\n\nconst severityMap = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nlet severity = (msg.severity || \"low\").toLowerCase();\n\nmsg.payload = {\n    \"@timestamp\": msg[\"@timestamp\"] || now,\n\n    device_id: msg.device_id || \"unknown\",\n    device_name: msg.device_name || \"Device\",\n    device_type: msg.device_type || \"sensor\",\n\n    site: \"small-office\",\n    room: msg.room || \"unknown\",\n\n    event_type: msg.event_type || \"temperature_event\",\n    category: \"temperature\",\n\n    severity: severity,\n    severity_level: severityMap[severity] || 2,\n\n    metric_name: \"temperature\",\n    metric_value:\n        msg.metadata?.new_temp ||\n        msg.metadata?.freezing_temp ||\n        msg.metadata?.replayed_value ||\n        0,\n\n    source_ip: msg.source_ip || \"192.168.1.1\",\n\n    status:\n        severityMap[severity] >= 3\n            ? \"anomalous\"\n            : \"normal\",\n\n    metadata: msg.metadata || {},\n\n    message:\n        msg.event_type === \"temperature_spike\"\n            ? \"Abnormal temperature spike detected\"\n            : msg.event_type === \"temperature_freeze\"\n            ? \"Abnormal temperature drop detected\"\n            : msg.event_type === \"temperature_replay\"\n            ? \"Replay attack detected on temperature sensor\"\n            : (msg.event_type || \"event\") + \" detected\"\n};\n\nmsg.topic = `iot/small-office/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 240,
+        "wires": [
+            [
+                "269ca85b1323da57",
+                "43405f273d0ef60b"
+            ]
+        ]
+    },
+    {
+        "id": "43405f273d0ef60b",
+        "type": "debug",
+        "z": "b00939799c682670",
+        "name": "Temperature Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "0134eba43beb81f9",
+        "type": "inject",
+        "z": "2aab319bfc9fa92f",
+        "name": "Start Suspicious",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "x": 464.1999816894531,
+        "y": 343.1999969482422,
+        "wires": [
+            [
+                "388ac7bf9828bd30"
+            ]
+        ]
+    },
+    {
+        "id": "388ac7bf9828bd30",
+        "type": "function",
+        "z": "2aab319bfc9fa92f",
+        "name": "emit sequence (3 msgs)",
+        "func": "const now = () => new Date().toISOString();\nconst device = \"lock-001\";\n\n[1, 2, 0].forEach((v, i) => {\n\n    node.send({\n        payload: {\n            device_id: device,\n            device_type: \"smart_lock\",\n\n            location: {\n                site: \"small-office\",\n                room: \"entrance\"\n            },\n\n            event_type: \"pin_attempt\",\n            value: v,\n\n            severity: i === 1 ? \"medium\" : \"low\",\n\n            \"@timestamp\": now(),\n\n            source_ip: \"192.0.2.\" + Math.floor(Math.random() * 250),\n\n            metadata: {\n                attempt: v\n            }\n        }\n    });\n\n});\n\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 340,
+        "wires": [
+            [
+                "4cfc6a0cbf63b64a"
+            ]
+        ]
+    },
+    {
+        "id": "4b5d73a72935c8e6",
+        "type": "inject",
+        "z": "2aab319bfc9fa92f",
+        "name": "Start Malicious",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "x": 464.1999816894531,
+        "y": 463.1999969482422,
+        "wires": [
+            [
+                "39e85bf91d3249e7"
+            ]
+        ]
+    },
+    {
+        "id": "39e85bf91d3249e7",
+        "type": "function",
+        "z": "2aab319bfc9fa92f",
+        "name": "emit_bruteforce_and_lockout",
+        "func": "function now(){\n    return new Date().toISOString();\n}\n\nlet device = \"lock-001\";\n\nfor(let i = 1; i <= 6; i++){\n\n    setTimeout(() => {\n\n        node.send({\n            payload: {\n                device_id: device,\n                device_type: \"smart_lock\",\n\n                location: {\n                    site: \"small-office\",\n                    room: \"entrance\"\n                },\n\n                event_type: \"login_failure\",\n                value: i,\n                severity: \"high\",\n\n                \"@timestamp\": now(),\n\n                source_ip: \"192.168.1.\" + (100 + i),\n\n                metadata: {\n                    attempt: i,\n                    attack: \"bruteforce\"\n                }\n            }\n        });\n\n    }, i * 200);\n}\n\nsetTimeout(() => {\n\n    for(let i = 1; i <= 3; i++){\n\n        node.send({\n            payload: {\n                device_id: device,\n                device_type: \"smart_lock\",\n\n                location: {\n                    site: \"small-office\",\n                    room: \"entrance\"\n                },\n\n                event_type: \"blocked_attempt\",\n                value: i,\n                severity: \"medium\",\n\n                \"@timestamp\": now(),\n\n                source_ip: \"192.168.1.\" + (210 + i),\n\n                metadata: {\n                    reason: \"lockout_active\",\n                    blocked_attempt: i\n                }\n            }\n        });\n\n    }\n\n}, 1800); \n\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 460,
+        "wires": [
+            [
+                "ccb0d9b5a207b2fa"
+            ]
+        ]
+    },
+    {
+        "id": "ccb0d9b5a207b2fa",
+        "type": "function",
+        "z": "2aab319bfc9fa92f",
+        "name": "lockout_manager",
+        "func": "function now(){\n    return new Date().toISOString();\n}\n\nlet device = \"lock-001\";\n\nsetTimeout(() => {\n\n    node.send({\n        payload: {\n            device_id: device,\n            device_type: \"smart_lock\",\n\n            location: {\n                site: \"small-office\",\n                room: \"entrance\"\n            },\n\n            event_type: \"account_lockout\",\n            severity: \"critical\",\n\n            \"@timestamp\": now(),\n\n            source_ip: \"192.168.1.200\",\n\n            metadata: {\n                reason: \"too_many_failures\",\n                threshold: 5\n            }\n        }\n    });\n\n}, 1500);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1004.1999816894531,
+        "y": 463.1999969482422,
+        "wires": [
+            [
+                "4cfc6a0cbf63b64a"
+            ]
+        ]
+    },
+    {
+        "id": "4cfc6a0cbf63b64a",
+        "type": "function",
+        "z": "2aab319bfc9fa92f",
+        "name": "Normalize Door JSON",
+        "func": "const p = msg.payload || {};\n\nconst severity = (p.severity || \"low\").toLowerCase();\n\nconst map = {\n    info: 1,\n    low: 2,\n    medium: 3,\n    high: 4,\n    critical: 5\n};\n\nconst severity_level = map[severity] || 2;\n\nconst eventType = p.event_type || \"pin_attempt\";\n\n/* ===== Dynamic metrics ===== */\nlet metricName = \"attempt_count\";\nlet metricValue = p.value ?? 0;\nlet metricUnit = \"count\";\nlet threshold = 3;\n\n/* تحسين مهم */\nif (eventType === \"login_failure\") {\n    metricName = \"failed_attempts\";\n}\n\nif (eventType === \"unlock\" || eventType === \"lock\") {\n    metricName = \"lock_state\";\n    metricUnit = \"state\";\n    threshold = 1;\n}\n\nif (eventType === \"account_lockout\" || eventType === \"lockout_applied\") {\n    metricName = \"lockout_duration\";\n    metricUnit = \"seconds\";\n    threshold = 300;\n}\n\n/* ===== Device mapping ===== */\nconst deviceId = p.device_id || \"lock-001\";\n\nconst deviceMap = {\n    \"lock-001\": {\n        room: \"main_office\",\n        name: \"Main Office Lock\"\n    },\n    \"lock-002\": {\n        room: \"server_room\",\n        name: \"Server Room Lock\"\n    }\n};\n\nconst info = deviceMap[deviceId] || {\n    room: \"main_office\",\n    name: \"Smart Lock\"\n};\n\nconst room = info.room;\nconst deviceName = info.name;\n\n/* ===== Final payload ===== */\nmsg.payload = {\n    \"@timestamp\": p[\"@timestamp\"] || new Date().toISOString(),\n\n    device_id: deviceId,\n    device_name: deviceName,\n    device_type: \"smart_lock\",\n\n    site: p.location?.site || \"small-office\",\n    room: room,\n\n    event_type: eventType,\n    category: \"authentication\",\n\n    severity: severity,\n    severity_level: severity_level,\n\n    metric_name: metricName,\n    metric_value: metricValue,\n    metric_unit: metricUnit,\n    threshold: threshold,\n\n    source_ip: p.source_ip || \"192.168.1.40\",\n\n    status:\n        severity_level >= 3\n        ? \"anomalous\"\n        : \"normal\",\n\n    incident_id:\n        severity_level >= 4\n        ? \"INC-\" + Date.now()\n        : null,\n\n    metadata: {\n        ...(p.metadata || {})\n    },\n\n    message:\n        eventType === \"unlock\"\n        ? \"Door unlocked successfully\"\n        : eventType === \"lock\"\n        ? \"Door locked\"\n        : eventType === \"account_lockout\"\n        ? \"Lockout triggered after repeated failures\"\n        : eventType === \"lockout_applied\"\n        ? \"Lockout mode activated\"\n        : eventType === \"blocked_attempt\"\n        ? \"Access blocked during lockout\"\n        : eventType === \"login_failure\"\n        ? \"Multiple failed login attempts detected\"\n        : \"PIN attempt detected\"\n};\n\n/* ===== Topic ===== */\nmsg.topic =\n`iot/${msg.payload.site}/${msg.payload.device_type}/${msg.payload.device_id}/event`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1040,
+        "y": 280,
+        "wires": [
+            [
+                "47f7d6ba16b36c66",
+                "d7e430c547a48a9f"
+            ]
+        ]
+    },
+    {
+        "id": "47f7d6ba16b36c66",
+        "type": "mqtt out",
+        "z": "2aab319bfc9fa92f",
+        "name": "iot/small-office/smart_lock/lock-001/event",
+        "topic": "",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 1420,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "d7e430c547a48a9f",
+        "type": "debug",
+        "z": "2aab319bfc9fa92f",
+        "name": "SmartLock Events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1364.1999816894531,
+        "y": 403.1999969482422,
+        "wires": []
+    },
+    {
+        "id": "736f77dd86434351",
+        "type": "http in",
+        "z": "e9bfcee86f13cfce",
+        "name": "SOAR Action Receiver",
+        "url": "/soar_action",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 100,
+        "y": 180,
+        "wires": [
+            [
+                "1dff8c9b1c923a11",
+                "0481d2bf430c66c1"
+            ]
+        ]
+    },
+    {
+        "id": "1dff8c9b1c923a11",
+        "type": "function",
+        "z": "e9bfcee86f13cfce",
+        "name": "SOAR Actions",
+        "func": "if (typeof msg.payload === \"string\") {\n    msg.payload = JSON.parse(msg.payload);\n}\n\nlet action = msg.payload.action || \"unknown\";\nlet device = msg.payload.device_id || \"unknown\";\nlet ip = msg.payload.source_ip || \"unknown\";\nlet response = {\n    timestamp: new Date().toISOString(),\n    action: action,\n    device_id: device,\n    source_ip: ip,\n    response_status: \"executed\"\n};\n\nif (action === \"quarantine\") {\n    node.warn(\"Quarantining device: \" + device);\n    response.result = \"Device isolated\";\n}\n\nif (action === \"block_ip\") {\n    global.set(\"blocked_ip\", ip);\n    node.warn(\"Blocking IP: \" + ip);\n    response.result = \"IP blocked\";\n}\n\nif (action === \"disable_device\") {\n    global.set(\"disabled_device\", device);\n    node.warn(\"Disabling device: \" + device);\n    response.result = \"Device disabled\";\n}\n\nif (action === \"shutdown\") {\n    node.warn(\"MQTT shutdown command sent to: \" + device);\n    response.result = \"Shutdown signal sent\";\n}\n\nmsg.payload = response;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 180,
+        "wires": [
+            [
+                "mqtt_function",
+                "76dd5d8113e630a4",
+                "760feafc6a5b49ce"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_function",
+        "type": "function",
+        "z": "e9bfcee86f13cfce",
+        "name": "MQTT Shutdown Command",
+        "func": "msg.topic = 'iot/' + msg.payload.device_id + '/control';\nmsg.payload = JSON.stringify({\n    command: 'shutdown',\n    reason: 'SOAR automated response'\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 120,
+        "wires": [
+            [
+                "mqtt_out"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out",
+        "type": "mqtt out",
+        "z": "e9bfcee86f13cfce",
+        "name": "MQTT Kill Switch",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "c7d14c9e9a34e88b",
+        "x": 940,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "76dd5d8113e630a4",
+        "type": "debug",
+        "z": "e9bfcee86f13cfce",
+        "name": "SOAR Logs",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 640,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "760feafc6a5b49ce",
+        "type": "http response",
+        "z": "e9bfcee86f13cfce",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 650,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "0481d2bf430c66c1",
+        "type": "debug",
+        "z": "e9bfcee86f13cfce",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 260,
+        "y": 240,
+        "wires": []
+    }
+]

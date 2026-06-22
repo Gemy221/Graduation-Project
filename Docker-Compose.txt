@@ -1,0 +1,140 @@
+services:
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.12.0
+    container_name: elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=true
+      - xpack.security.http.ssl.enabled=false
+      - xpack.security.transport.ssl.enabled=false
+      - ELASTIC_PASSWORD=123456
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+    ports:
+      - "9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.12.0
+    container_name: kibana
+    ports:
+      - "5601:5601"
+    depends_on:
+      - elasticsearch
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+      - ELASTICSEARCH_SERVICEACCOUNTTOKEN=AAEAAWVsYXN0aWMva2liYW5hL215LXRva2VuOl9YaTZKRC1YUi1DMjFxMWdjWi0wbFE
+      -  XPACK_ENCRYPTEDSAVEDOBJECTS_ENCRYPTIONKEY=a7f3c9d2e1b4a8f6c3d9e2b1a4f7c8d3
+
+  node-red:
+    image: nodered/node-red
+    container_name: node-red
+    ports:
+      - "1880:1880"
+    volumes:
+      - nodered_data:/data
+
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.12.0
+    container_name: filebeat
+    user: root
+    command: ["--strict.perms=false"]
+    volumes:
+      - ./filebeat.yml:/usr/share/filebeat/filebeat.yml
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    depends_on:
+      - elasticsearch
+
+  shuffle-db:
+    image: mongo:4.4
+    container_name: shuffle-db
+    volumes:
+      - shuffle_db:/data/db
+
+  shuffle-backend:
+    image: ghcr.io/shuffle/shuffle-backend:latest
+    container_name: shuffle-backend
+    environment:
+      - DATASTORE_HOST=shuffle-db
+      - DATASTORE_PORT=27017
+      - SHUFFLE_OPENSEARCH_URL=http://elasticsearch:9200
+      - SHUFFLE_OPENSEARCH_USERNAME=elastic
+      - SHUFFLE_OPENSEARCH_PASSWORD=123456
+    depends_on:
+      - shuffle-db
+    ports:
+      - "5001:5001"
+
+  shuffle-frontend:
+    image: ghcr.io/shuffle/shuffle-frontend:latest
+    container_name: shuffle-frontend
+    ports:
+      - "3001:80"
+    depends_on:
+      - shuffle-backend
+
+  shuffle-orborus:
+    image: ghcr.io/shuffle/shuffle-orborus:latest
+    container_name: shuffle-orborus
+    restart: unless-stopped
+
+    depends_on:
+      - shuffle-backend
+
+    environment:
+      - BASE_URL=http://shuffle-backend:5001
+      - ENVIRONMENT_NAME=Shuffle
+
+      - RUNNING_MODE=docker
+      - DOCKER_API_VERSION=1.40
+
+      - ORBORUS_CONTAINER_NAME=shuffle-orborus
+
+      - SHUFFLE_WORKER_VERSION=latest
+      - SHUFFLE_APP_SDK_VERSION=latest
+
+      - BASE_IMAGE_NAME=frikky/shuffle
+      - BASE_IMAGE_REGISTRY=docker.io
+
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mosquitto
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - mosquitto_config:/mosquitto/config
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
+
+  soar-dashboard:
+    image: node:20-alpine
+    container_name: soar-dashboard
+    restart: unless-stopped
+    working_dir: /app
+    ports:
+      - "3000:5173"
+    volumes:
+      - ./soar-dashboard:/app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    environment:
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - ELASTICSEARCH_USERNAME=elastic
+      - ELASTICSEARCH_PASSWORD=123456
+    depends_on:
+      elasticsearch:
+        condition: service_started
+
+
+volumes:
+  esdata:
+  nodered_data:
+  shuffle_db:
+  mosquitto_config:
+  mosquitto_data:
+  mosquitto_log:
